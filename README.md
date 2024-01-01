@@ -91,6 +91,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/j7p7be5wzkqndec/alfa-hidden.php/file">Alfa Hidden</a> 
 <img src="https://i.imgur.com/YftB5jk.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/qrgt40k3ngwzdwg/alfa-riot.php/file">Alfa R1OT</a> 
+<img src="https://i.imgur.com/9JgTjfh.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/9luy9sjioxo8p2p/b374k-0.1_shell.php/file">b374k-0.1</a>
 <img src="https://imgur.com/8iKWJo6.png" alt="beruangsalju profile">
 
@@ -625,6 +628,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/gwayaoygm2smolj/Moshkela.php/file">Moskela</a>
 <img src="https://i.imgur.com/GKMnhDW.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/83gvg8q7xstjs0z/combet.php/file">Mr.Combet</a>
+<img src="https://i.imgur.com/YD0Qp3R.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/wk5n4kq4ld8y0e9/nulz.php/file">Nulz Bypass</a>
 <img src="https://i.imgur.com/UvZjElS.png" alt="beruangsalju profile">
 
@@ -1089,3 +1095,6 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 	
 # <a href="https://www.mediafire.com/file/sm4vqlu2byfyka8/error.php/file"> 3RR0R</a> 
 <img src="https://i.imgur.com/OTDD2YH.jpg" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/vfbhtqyhr5hf6oj/1337w0rm.php/file"> 1337w0rm</a> 
+<img src="https://i.imgur.com/eMWsE3M.png" alt="beruangsalju profile">
