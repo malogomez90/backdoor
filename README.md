@@ -337,6 +337,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/nv79mck0a87nq49/ets.php/file">Evil Twin Shell</a>
 <img src="https://i.imgur.com/tONuvml.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/7ltt7or6n78hkpz/evilmini.php/file">Evil Twin Mini</a>
+<img src="https://i.imgur.com/nOHMsfF.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/kg1et4x2x7fut8b/esesia.php/file">Esesia ( CMD )</a>
 <img src="https://i.imgur.com/9Ep44Mz.png" alt="beruangsalju profile">
 
@@ -691,6 +694,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/7c683mpzkzuy6ry/ophellia.php/file">Ophellia</a>
 <img src="https://i.imgur.com/IRBMmgG.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/bcnwp8hw63rgyim/oracle.php/file">Oracle</a>
+<img src="https://i.imgur.com/MGhHmco.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/slpg9cm69b0gwgj/pwn_shell.php/file">p0wny</a>
 <img src="https://imgur.com/QHro0dL.png" alt="beruangsalju profile">
   
@@ -777,6 +783,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/isn2cb34v38ipl0/rome-shell.php/file"> rome shell </a>
 <img src="https://i.imgur.com/ZaVdWt3.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/66nn34fzn1rsw6w/ransomlisa.php/file"> RansomWebLisa</a>
+<img src="https://i.imgur.com/H5OCE7l.jpg" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/ma0fjtnvp7jpchd/sfm-bypass_shell.php/file">Simple File Manager Bypass</a>
 <img src="https://imgur.com/uiB4HT6.png" alt="beruangsalju profile">
@@ -873,6 +882,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/k47x57wjus9s621/sb403.php/file">SB403</a>
 <img src="https://i.imgur.com/InT3DGG.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/eo8ct557migwsn3/smoker.php/file">SMOKER</a>
+<img src="https://i.imgur.com/8P8VoN2.jpg" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/viizjs2wqsu880h/troll_shell.php/file">TR0LL1N9</a> 
 <img src="https://imgur.com/kBCu1zl.png" alt="beruangsalju profile">
@@ -1098,3 +1110,6 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/vfbhtqyhr5hf6oj/1337w0rm.php/file"> 1337w0rm</a> 
 <img src="https://i.imgur.com/eMWsE3M.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/swv4uy8ya880hy7/403yonezu.php/file">403 Bypass</a> 
+<img src="https://i.imgur.com/jeOvGN5.png" alt="beruangsalju profile">
