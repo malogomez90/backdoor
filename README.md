@@ -310,6 +310,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/3ib5kv8e9r2pn7t/d7net_mini.php/file">D7NET MINI</a>
 <img src="https://i.imgur.com/CuFetlQ.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/2oj52wq04g3t7cq/deadsec.php/file">DeadSec</a>
+<img src="https://i.imgur.com/cl6wEz4.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/qgm1s3jib12pg1z/ecchi_bypass.php/file">Ecchi Bypass</a>
 <img src="https://i.imgur.com/KsgYPxe.png" alt="beruangsalju profile">
 	
@@ -669,6 +672,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/k5e1i535o2talt8/omest_shell.aspx/file">Omest Aspx Shell</a> ( Windows )
 <img src="https://imgur.com/1c9KnKh.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/pktyhx0pqxjgw1j/omest_shell.asp/file">Omest Asp Shell</a> ( Windows )
+<img src="https://i.imgur.com/21n5WPH.png" alt="beruangsalju profile">
 
 # <a href="">0day ( Priv8 )</a> 
 <img src="https://i.imgur.com/bPh2d3A.png" alt="beruangsalju profile">
