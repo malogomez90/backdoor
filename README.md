@@ -274,6 +274,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/iy7048i40emsjst/cmdsql.aspx/file">CMD SQL ( ASPX )</a>
 <img src="https://i.imgur.com/hdfBsAP.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/lkp7xmimya3h4zl/CyberSpy5.Asp/file">CyberSpy ( ASP )</a>
+<img src="https://i.imgur.com/7nxR14i.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/sqqcs37r9vzjhpn/dihanhaxor_shell.php/file">DihanHaxor</a>
 <img src="https://imgur.com/20Fv1Y0.png" alt="beruangsalju profile">
 
@@ -499,6 +502,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/jngtilwbg14rw0c/I-47.php/file">I-47</a>
 <img src="https://i.imgur.com/pOCYniF.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/wkrts6w8p32e6w5/ices.asp/file">Ices ( ASP )</a>
+<img src="https://i.imgur.com/Nw94vVR.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/dzu23mqxj6qp87r/jca.php/file">Java Cyber Army</a>
 <img src="https://i.imgur.com/zaWTuMH.png" alt="beruangsalju profile">
 
@@ -654,6 +660,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/83gvg8q7xstjs0z/combet.php/file">Mr.Combet</a>
 <img src="https://i.imgur.com/YD0Qp3R.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/khwmznav5vhknuj/mumasec.asp/file">Mumasec ( ASP )</a>
+<img src="https://i.imgur.com/ADXIQrg.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/wk5n4kq4ld8y0e9/nulz.php/file">Nulz Bypass</a>
 <img src="https://i.imgur.com/UvZjElS.png" alt="beruangsalju profile">
@@ -817,6 +826,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/66nn34fzn1rsw6w/ransomlisa.php/file"> RansomWebLisa</a>
 <img src="https://i.imgur.com/H5OCE7l.jpg" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/am8vvigxssvsvbu/redhathacker.asp/file"> RedHatHacker ( ASP )</a>
+<img src="https://i.imgur.com/7oTAktf.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/ma0fjtnvp7jpchd/sfm-bypass_shell.php/file">Simple File Manager Bypass</a>
 <img src="https://imgur.com/uiB4HT6.png" alt="beruangsalju profile">
 
@@ -921,6 +933,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/y2wpg17l7xg9zfd/spyfinal.aspx/file">SPY FINAL ( ASPX )</a>
 <img src="https://i.imgur.com/gwDZjtu.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/lkcj6i46qrpj6ym/spyder.asp/file">SPYDER( ASP )</a>
+<img src="https://i.imgur.com/LRBkfus.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/viizjs2wqsu880h/troll_shell.php/file">TR0LL1N9</a> 
 <img src="https://imgur.com/kBCu1zl.png" alt="beruangsalju profile">
@@ -1119,6 +1134,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/mdvkajlpswhpgmf/zerobyte.php/file">ZeroByte.ID Shell</a> 
 <img src="https://i.imgur.com/oM0Zv3x.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/loe5riztza6uz9w/ZehirIV.asp/file">Zehir ( ASP )</a> 
+<img src="https://i.imgur.com/XebHLFb.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/uc6b2sx6zw3ciar/403.php/file">403 FORBIDDEN SHELL BYPASS</a> 
 <img src="https://i.imgur.com/nsKzWeb.jpg" alt="beruangsalju profile">
