@@ -856,6 +856,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/f7aqeavlmxsepli/ssix.shtml/file">SSI X</a> ( SHTML )
 <img src="https://i.imgur.com/o9SYIgc.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/52oawpheuh0713e/ssibypass.shtml/file">SSI BYPASS</a> ( SHTML )
+<img src="https://i.imgur.com/Fos0Abp.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/v6bhgghjafklqo5/anonghost.shtml/file">SSI ANONGHOST</a> ( SHTML )
 <img src="https://i.imgur.com/9Bd0iT1.png" alt="beruangsalju profile">
 
