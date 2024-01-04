@@ -82,6 +82,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/lr9v4tm196dtcdo/awen.aspx/file">Awen CMD ( ASPX )</a>
 <img src="https://i.imgur.com/J5HkWzL.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/c53znjghu48c1tz/admin.asp/file">Admin ( ASP )</a>
+<img src="https://i.imgur.com/7sM28pA.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/qv97adxdb23ld8q/alfa_shell.php/file">Alfa Solevisible</a> 
 <img src="https://imgur.com/MlSmd7R.png" alt="beruangsalju profile">
 
@@ -370,6 +373,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/stus4nahumfzmb4/exalt.php/file">Exalt Sovereign</a>
 <img src="https://i.imgur.com/J2tkWAV.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/k503tl07esjcruh/esfo.asp/file">Esfo ( ASP )</a>
+<img src="https://i.imgur.com/mScI5wd.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/awp5cctr75qedz8/fbi_shell.php/file">Federal Bureau of Investigation</a>
 <img src="https://imgur.com/XlHNpBt.png" alt="beruangsalju profile">
 
@@ -523,6 +529,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/shmqonwjwbhyg57/jkt48.php/file">Jkt48</a>
 <img src="https://i.imgur.com/X1J1jNT.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/j5ruoosvg5wp30u/jyewu.asp/file">Jyewu ( ASP )</a>
+<img src="https://i.imgur.com/mHaRg4p.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/qvk9hn9xa047ikx/k2ll33d.php/file">k2ll33d</a>
 <img src="https://i.imgur.com/J4QJF0K.png" alt="beruangsalju profile">
 	
@@ -663,6 +672,12 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/khwmznav5vhknuj/mumasec.asp/file">Mumasec ( ASP )</a>
 <img src="https://i.imgur.com/ADXIQrg.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/6jyi538ycyyz87n/mm.asp/file">mm ( ASP )</a>
+<img src="https://i.imgur.com/1uUeNY4.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/mb77uxwri7sfe0x/magde.aspx/file">Magde ( ASPX )</a>
+<img src="https://i.imgur.com/Ilr6K9H.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/wk5n4kq4ld8y0e9/nulz.php/file">Nulz Bypass</a>
 <img src="https://i.imgur.com/UvZjElS.png" alt="beruangsalju profile">
@@ -936,6 +951,12 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/lkcj6i46qrpj6ym/spyder.asp/file">SPYDER( ASP )</a>
 <img src="https://i.imgur.com/LRBkfus.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/3vg3snd8n6nwups/shat.asp/file">shat ( ASP )</a>
+<img src="https://i.imgur.com/JDDKL6b.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/a8fgttaujz0b24w/saskra.php/file">Saskra</a>
+<img src="https://i.imgur.com/fEqB0Hz.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/viizjs2wqsu880h/troll_shell.php/file">TR0LL1N9</a> 
 <img src="https://imgur.com/kBCu1zl.png" alt="beruangsalju profile">
