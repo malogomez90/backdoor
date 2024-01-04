@@ -850,6 +850,21 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/ksyi3i9ooz8rfmp/ssi_shell.shtml/file">SSI</a> ( SHTML )
 <img src="https://imgur.com/VjtcwsO.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/1fx92al64siq1a7/ssixapache.shtml/file">SSI X APACHE</a> ( SHTML )
+<img src="https://i.imgur.com/lV193yU.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/f7aqeavlmxsepli/ssix.shtml/file">SSI X</a> ( SHTML )
+<img src="https://i.imgur.com/o9SYIgc.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/v6bhgghjafklqo5/anonghost.shtml/file">SSI ANONGHOST</a> ( SHTML )
+<img src="https://i.imgur.com/9Bd0iT1.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/dp4ho1au2siktq5/ssiidx.shtml/file">SSI INDOXPLOIT</a> ( SHTML )
+<img src="https://i.imgur.com/nz4pDEz.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/syqg3jk0bn07pkl/alfassi.shtml/file">SSI ALFA</a> ( SHTML )
+<img src="https://i.imgur.com/5NWe0BA.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/3ak2plgf4k07jxn/shortcut.php/file"> shor7cut </a>
 <img src="https://i.imgur.com/Ncha9AF.png" alt="beruangsalju profile">
 	
