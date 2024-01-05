@@ -460,6 +460,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/4smqweszhsj7meu/gazashell.php/file"> GaZa</a>
 <img src="https://i.imgur.com/rs2VMDH.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/55swu8z6n3r8ip7/ghostkiller.php/file"> GhostKiller</a>
+<img src="https://i.imgur.com/RcoRYjl.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/k5vkn7tl0273in4/rebirthhaxor_minishell.php/file">.: h 4 x 0 r :.</a>
 <img src="https://imgur.com/92qmEXz.png" alt="beruangsalju profile">
 
@@ -552,6 +555,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/j5ruoosvg5wp30u/jyewu.asp/file">Jyewu ( ASP )</a>
 <img src="https://i.imgur.com/mHaRg4p.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/3ukaqalvqlvrxnv/jodoh.php/file">JodohTukar</a>
+<img src="https://i.imgur.com/nMrnkE1.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/qvk9hn9xa047ikx/k2ll33d.php/file">k2ll33d</a>
 <img src="https://i.imgur.com/J4QJF0K.png" alt="beruangsalju profile">
@@ -739,6 +745,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/5wjjcpvnkms0l2g/nightrunner.aspx/file">NightRunner ( ASPX )</a>
 <img src="https://i.imgur.com/Z8LPkV7.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/ul4ql4n9ujtk0ew/noobshell.php/file">N00BSHELL</a>
+<img src="https://i.imgur.com/X1W3D9C.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/k5e1i535o2talt8/omest_shell.aspx/file">Omest ( ASPX )</a>
 <img src="https://imgur.com/1c9KnKh.png" alt="beruangsalju profile">
 
@@ -873,6 +882,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/am8vvigxssvsvbu/redhathacker.asp/file"> RedHatHacker ( ASP )</a>
 <img src="https://i.imgur.com/7oTAktf.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/dmxv0pp1nvftwjv/rootkit.php/file"> RootKit</a>
+<img src="https://i.imgur.com/VCx1PeD.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/ma0fjtnvp7jpchd/sfm-bypass_shell.php/file">Simple File Manager Bypass</a>
 <img src="https://imgur.com/uiB4HT6.png" alt="beruangsalju profile">
