@@ -394,8 +394,14 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/7rudof1j94d395q/fluxionbypass.php/file"> Flux1on Bypass</a>
 <img src="https://i.imgur.com/E3GFT1T.png" alt="beruangsalju profile">
 
-# <a href="https://www.mediafire.com/file/kn873m4yp5dpmqv/FX-Backdoor(1.3).php/file"> FierzaXploit 1.3 Bypass</a>
+# <a href="https://www.mediafire.com/file/qiuvr00ioxhz6zo/fierzashell.php/file"> FierzaShell</a>
+<img src="https://i.imgur.com/zbOoLTW.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/kn873m4yp5dpmqv/FX-Backdoor(1.3).php/file"> FierzaXploit Bypass</a>
 <img src="https://i.imgur.com/DLosV1K.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/0pp3duozjz7wy9j/fierzabypass403.php/file"> FierzaBypass 403</a>
+<img src="https://i.imgur.com/e4urf1d.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/ikwn8fwk5cee2k1/fm1.php/file"> Filemanager</a>
 <img src="https://i.imgur.com/WMFV3BY.png" alt="beruangsalju profile">
@@ -801,6 +807,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/734rz62fu3jtxge/priv9shell.php/file">Priv9Shell</a>
 <img src="https://i.imgur.com/2jyfToB.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/u2ar823q8ld8roq/potato.php/file">PotatoZ</a>
+<img src="https://i.imgur.com/UIUqsQ1.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/wle2irf1mu7ax7f/qey.php/file">QeyFrQ</a>
 <img src="https://i.imgur.com/4nH3ijv.png" alt="beruangsalju profile">
