@@ -415,7 +415,13 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/psc9tggforf50uk/gecko-v2-bypass_shell.php/file">Gecko v2 Bypass</a>
 <img src="https://imgur.com/MV6777I.png" alt="beruangsalju profile">
 
-# <a href="https://www.mediafire.com/file/ufmo26c5uzswk2y/gecko-v3.php/file">Gecko v3 Bypass</a>
+# <a href="https://www.mediafire.com/file/l07au2ojuq4xpu4/gecko-login.php/file">Gecko v3 Bypass</a>
+<img src="https://i.imgur.com/ASAqQP7.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/6nnc5fitp8kev6e/gecko-new.php/file">Gecko v4 Bypass</a>
+<img src="https://i.imgur.com/iCmR8Qb.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/ufmo26c5uzswk2y/gecko-v3.php/file">Gecko Priv8 Bypass</a>
 <img src="https://i.imgur.com/0K6aF5n.png" alt="beruangsalju profile">
  
 # <a href="https://www.mediafire.com/file/0k6drfbyxy202e1/simple.php/file"> GaLeRz </a>
