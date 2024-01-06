@@ -1027,6 +1027,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/a8fgttaujz0b24w/saskra.php/file">Saskra</a>
 <img src="https://i.imgur.com/fEqB0Hz.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/vdfj9lzpwvopjzy/simao.php/file">Simao</a>
+<img src="https://i.imgur.com/CfS2ZqM.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/viizjs2wqsu880h/troll_shell.php/file">TR0LL1N9</a> 
 <img src="https://imgur.com/kBCu1zl.png" alt="beruangsalju profile">
 
