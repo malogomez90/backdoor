@@ -85,6 +85,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/c53znjghu48c1tz/admin.asp/file">Admin ( ASP )</a>
 <img src="https://i.imgur.com/7sM28pA.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/naptek6dmcjx6cf/acx.php/file">AnarchoXploit</a>
+<img src="https://i.imgur.com/qD6rWg6.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/qv97adxdb23ld8q/alfa_shell.php/file">Alfa Solevisible</a> 
 <img src="https://imgur.com/MlSmd7R.png" alt="beruangsalju profile">
 
