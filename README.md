@@ -1162,7 +1162,7 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/p727casrwj5oakk/wso-green.php/file">WSO GREEN SHELL</a> 
 <img src="https://i.imgur.com/gz4pS8M.png" alt="beruangsalju profile">
 
-# <a href="https://www.mediafire.com/file/xyy4xj04arsc17r/wso-dadsec.php/file">WSO DADSEC</a> 
+# <a href="https://www.mediafire.com/file/xyy4xj04arsc17r/wso-dadsec.php/file">WSO DADSEC SHELL</a> 
 <img src="https://i.imgur.com/URZCcJ0.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/qme387j69q0i4yj/wsomini.php/file">WSO MINISHELL</a> 
