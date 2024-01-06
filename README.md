@@ -415,6 +415,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/n94tubo0fsz7xfj/filebs.php/file"> Filemanager by BS</a>
 <img src="https://i.imgur.com/ymE3pNL.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/bblo2ohz41oejtt/filemanager-yuri.php/file"> Filemanager by Yuri</a>
+<img src="https://i.imgur.com/kDEEpCr.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/ctdduqf9xk7k3ph/gecko-v1-bypass_shell.php/file">Gecko v1 Bypass</a>
 <img src="https://imgur.com/iLaKtvd.png" alt="beruangsalju profile">
  
@@ -1158,7 +1161,10 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/p727casrwj5oakk/wso-green.php/file">WSO GREEN SHELL</a> 
 <img src="https://i.imgur.com/gz4pS8M.png" alt="beruangsalju profile">
-  
+
+# <a href="https://www.mediafire.com/file/xyy4xj04arsc17r/wso-dadsec.php/file">WSO DADSEC</a> 
+<img src="https://i.imgur.com/URZCcJ0.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/qme387j69q0i4yj/wsomini.php/file">WSO MINISHELL</a> 
 <img src="https://i.imgur.com/mflx93G.png" alt="beruangsalju profile">
 	
