@@ -616,6 +616,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/t2hwhholf4lex5z/lt.aspx/file"> LT ( ASPX )</a>
 <img src="https://i.imgur.com/9oCxG3j.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/6v4le84o7rjiz5w/lonely.php/file"> LoneLy</a>
+<img src="https://i.imgur.com/IQe1dCX.jpg" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/l4nn9vm1qqgogww/omestpriv8-V2_minishell.php/file">.: M 1 N 1 :.</a>
 <img src="https://imgur.com/J7RqIMu.png" alt="beruangsalju profile">
   
