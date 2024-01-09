@@ -391,6 +391,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/9sjlvhpv2ukwl21/errorbyte.php/file">ErrorByte</a>
 <img src="https://i.imgur.com/hr7ICuw.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/rgfgdzfc41lx4me/ernealizm.php/file">Ernealizm</a>
+<img src="https://i.imgur.com/oH3SDrS.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/awp5cctr75qedz8/fbi_shell.php/file">Federal Bureau of Investigation</a>
 <img src="https://imgur.com/XlHNpBt.png" alt="beruangsalju profile">
 
@@ -892,7 +895,7 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/4dbcii2fi3luedy/r58.php/file">r58</a>
 <img src="https://i.imgur.com/D8cZUv9.png" alt="beruangsalju profile">
 
-# <a href="https://www.mediafire.com/file/5vkp6p201wkv6sk/r.php/file">r57</a>
+# <a href="https://www.mediafire.com/file/5vkp6p201wkv6sk/r.php/file"> r57 </a>
 <img src="https://i.imgur.com/qBtZA0T.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/cyhg6oqk4get3vx/rbbd.php/file"> RBBD </a>
@@ -982,6 +985,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/7ct35xoinc9s08p/SyRiAn.php/file">SyRiAn Sh3ll V7</a>
 <img src="https://i.imgur.com/suROGQN.png" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/j83elxtg7pjt0sl/syrianv8.php/file">SyRiAn Sh3ll V8</a>
+<img src="https://i.imgur.com/KfRymt9.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/46ub7fcyxzkpag6/sea.php/file">SyRiAn Electronic Army</a>
 <img src="https://i.imgur.com/gUpuzuZ.png" alt="beruangsalju profile">
 
@@ -1053,6 +1059,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/vdfj9lzpwvopjzy/simao.php/file">Simao</a>
 <img src="https://i.imgur.com/CfS2ZqM.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/ai705dfk2lthtvm/simshell.php/file">Sim Attacker</a>
+<img src="https://i.imgur.com/hF7gajk.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/viizjs2wqsu880h/troll_shell.php/file">TR0LL1N9</a> 
 <img src="https://imgur.com/kBCu1zl.png" alt="beruangsalju profile">
