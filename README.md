@@ -640,6 +640,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 # <a href="https://www.mediafire.com/file/6v4le84o7rjiz5w/lonely.php/file"> LoneLy</a>
 <img src="https://i.imgur.com/IQe1dCX.jpg" alt="beruangsalju profile">
 
+# <a href="https://www.mediafire.com/file/qubl2kuhzn6d8b5/locusc99.php/file"> LocUsc99</a>
+<img src="https://i.imgur.com/widqc0v.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/l4nn9vm1qqgogww/omestpriv8-V2_minishell.php/file">.: M 1 N 1 :.</a>
 <img src="https://imgur.com/J7RqIMu.png" alt="beruangsalju profile">
   
@@ -1074,6 +1077,9 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/hneyvdw5foqpkc8/tca.php/file">TCA</a> 
 <img src="https://i.imgur.com/u1UxtzY.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/3fw115qfg6rf3fi/tiny.php/file">Tiny</a> 
+<img src="https://i.imgur.com/d7sIkSC.png" alt="beruangsalju profile">
 
 # <a href="https://www.mediafire.com/file/z8kstuh2csr7sop/UnknownSec-bypass_shell.php/file">UnknownSec Bypass</a>
 <img src="https://imgur.com/62InxIn.png" alt="beruangsalju profile">
