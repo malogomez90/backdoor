@@ -885,7 +885,13 @@ Date : 10 January 2023 [![Windows Badge](https://img.shields.io/badge/Windows-bl
 
 # <a href="https://www.mediafire.com/file/wz4plqlfbxzgcnw/r57-low.php/file">r57 1.31</a>
 <img src="https://i.imgur.com/6t24ScS.png" alt="beruangsalju profile">
-	
+
+# <a href="https://www.mediafire.com/file/vvdl2phgnatd2id/r57.1.35.php/file">r57 1.35</a>
+<img src="https://i.imgur.com/KdzM0IS.png" alt="beruangsalju profile">
+
+# <a href="https://www.mediafire.com/file/qoynngg207df61j/r57.1.43.php/file">r57 1.43</a>
+<img src="https://i.imgur.com/DyntkvT.png" alt="beruangsalju profile">
+
 # <a href="https://www.mediafire.com/file/cjeapao91pq2vft/r57.php/file">r57 1.50</a>
 <img src="https://i.imgur.com/yYS89YW.png" alt="beruangsalju profile">
 
